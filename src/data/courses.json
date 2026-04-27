@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "title": "Piano Căn Bản",
+        "level": "Người mới bắt đầu",
+        "duration": "3 tháng",
+        "desc": "Nắm vững nhạc lý và kỹ thuật ngón cơ bản. Đệm hát những ca khúc yêu thích."
+    },
+    {
+        "id": 2,
+        "title": "Piano Cổ Điển",
+        "level": "Trung cấp",
+        "duration": "6 tháng",
+        "desc": "Chinh phục các tác phẩm kinh điển của Mozart, Beethoven, Chopin."
+    },
+    {
+        "id": 3,
+        "title": "Masterclass",
+        "level": "Nâng cao",
+        "duration": "Linh hoạt",
+        "desc": "Hoàn thiện kỹ thuật biểu diễn chuyên nghiệp cùng các giảng viên hàng đầu."
+    }
+]

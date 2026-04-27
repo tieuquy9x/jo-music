@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "name": "Steinway & Sons D-274",
+        "category": "Grand Piano",
+        "price": "Liên hệ",
+        "image": "https://placehold.co/800x600/f5f5f4/171717?text=Steinway+D-274"
+    },
+    {
+        "id": 2,
+        "name": "Yamaha C3X",
+        "category": "Grand Piano",
+        "price": "Liên hệ",
+        "image": "https://placehold.co/800x600/f5f5f4/171717?text=Yamaha+C3X"
+    },
+    {
+        "id": 3,
+        "name": "Yamaha U3S",
+        "category": "Upright Piano",
+        "price": "Liên hệ",
+        "image": "https://placehold.co/800x600/f5f5f4/171717?text=Yamaha+U3S"
+    },
+    {
+        "id": 4,
+        "name": "Kawai K-300",
+        "category": "Upright Piano",
+        "price": "Liên hệ",
+        "image": "https://placehold.co/800x600/f5f5f4/171717?text=Kawai+K-300"
+    },
+    {
+        "id": 5,
+        "name": "Roland LX708",
+        "category": "Digital Piano",
+        "price": "Liên hệ",
+        "image": "https://placehold.co/800x600/f5f5f4/171717?text=Roland+LX708"
+    },
+    {
+        "id": 6,
+        "name": "Casio Celviano",
+        "category": "Digital Piano",
+        "price": "Liên hệ",
+        "image": "https://placehold.co/800x600/f5f5f4/171717?text=Casio+Celviano"
+    }
+]
