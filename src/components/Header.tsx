@@ -25,17 +25,16 @@ export default function Header() {
 
         {/* 2. Hotline (Hiển thị trên MỌI THIẾT BỊ) */}
         {/* Đã gỡ bỏ class 'hidden', đổi padding và font chữ linh hoạt theo màn hình */}
-        <div className="flex items-center gap-2 bg-indigo-50/80 px-3 md:px-5 py-1.5 md:py-2 rounded-full border border-indigo-100 shadow-inner hover:bg-indigo-100 transition-colors cursor-pointer group shrink-0">
+        <a href="tel:0909123456" className="flex items-center gap-2 bg-indigo-50/80 px-3 md:px-5 py-1.5 md:py-2 rounded-full border border-indigo-100 shadow-inner hover:bg-indigo-100 transition-colors cursor-pointer group shrink-0">
           <div className="relative flex h-2 w-2 md:h-3 md:w-3">
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
             <span className="relative inline-flex rounded-full h-2 w-2 md:h-3 md:w-3 bg-amber-500"></span>
           </div>
           <div className="text-xs md:text-sm font-medium text-slate-600">
-            {/* Trên điện thoại giấu dòng chữ này, trên màn hình lớn (sm) trở lên mới hiện */}
             <span className="hidden sm:inline">Tư vấn miễn phí: </span>
             <span className="font-bold text-indigo-950 group-hover:text-indigo-600 transition-colors tracking-wide">0909 123 456</span>
           </div>
-        </div>
+        </a>
 
         {/* 3. Menu Desktop */}
         <nav className="hidden md:block">
