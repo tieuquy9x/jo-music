@@ -14,20 +14,32 @@ export default function Header() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   return (
-    // Nền trắng mờ (white/90), chữ mặc định màu xanh Navy đậm (indigo-950)
     <header className="fixed top-0 left-0 w-full bg-white/90 backdrop-blur-md z-50 border-b border-slate-200 shadow-sm transition-all duration-300">
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-        {/* Logo - Đã đổi sang màu text-indigo-950 để nổi bật trên nền trắng */}
+        {/* 1. Logo (Bên trái) */}
         <Link href="/" className="text-2xl md:text-3xl font-serif font-bold tracking-wide text-indigo-950 hover:text-indigo-600 transition-colors uppercase">
           JO Music
         </Link>
 
-        {/* Menu cho Máy tính */}
+        {/* 2. KHU VỰC MỚI: Hotline nhấp nháy (Ở giữa) - Ẩn trên điện thoại để không bị tràn màn hình */}
+        <div className="hidden lg:flex items-center gap-3 bg-indigo-50/80 px-5 py-2 rounded-full border border-indigo-100 shadow-inner hover:bg-indigo-100 transition-colors cursor-pointer group">
+          {/* Hiệu ứng chấm tròn nhấp nháy (Pulse effect) bằng Tailwind CSS */}
+          <div className="relative flex h-3 w-3">
+            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
+            <span className="relative inline-flex rounded-full h-3 w-3 bg-amber-500"></span>
+          </div>
+
+          {/* Chữ Hotline */}
+          <div className="text-sm font-medium text-slate-600">
+            Tư vấn miễn phí: <span className="font-bold text-indigo-950 group-hover:text-indigo-600 transition-colors tracking-wide">0909 123 456</span>
+          </div>
+        </div>
+
+        {/* 3. Menu (Bên phải) */}
         <nav className="hidden md:block">
           <ul className="flex items-center gap-10">
             {menuItems.map((item) => (
               <li key={item.name}>
-                {/* Text slate-600 là màu xám đậm, hover sẽ ra màu xanh */}
                 <Link href={item.path} className="text-sm font-medium text-slate-600 hover:text-indigo-600 transition-colors duration-300 uppercase tracking-wider">
                   {item.name}
                 </Link>
@@ -36,7 +48,7 @@ export default function Header() {
           </ul>
         </nav>
 
-        {/* Nút Mobile Hamburger (Màu tối để dễ thấy) */}
+        {/* Nút Mobile Hamburger (Chỉ hiện trên điện thoại) */}
         <button className="md:hidden p-2 text-slate-800 focus:outline-none" onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}>
           {isMobileMenuOpen ? (
             <svg className="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
