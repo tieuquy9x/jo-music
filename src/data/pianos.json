@@ -3,42 +3,28 @@
         "id": 1,
         "name": "Steinway & Sons D-274",
         "category": "Grand Piano",
-        "price": "Liên hệ",
-        "image": "https://placehold.co/800x600/f5f5f4/171717?text=Steinway+D-274"
+        "price": "4.500.000.000đ",
+        "image": "https://images.unsplash.com/photo-1552422535-c45813c61732?q=80&w=1000&auto=format&fit=crop"
     },
     {
         "id": 2,
-        "name": "Yamaha C3X",
-        "category": "Grand Piano",
-        "price": "Liên hệ",
-        "image": "https://placehold.co/800x600/f5f5f4/171717?text=Yamaha+C3X"
+        "name": "Yamaha U3S",
+        "category": "Upright Piano",
+        "price": "210.000.000đ",
+        "image": "https://images.unsplash.com/photo-1571974599782-87624638275e?q=80&w=1000&auto=format&fit=crop"
     },
     {
         "id": 3,
-        "name": "Yamaha U3S",
-        "category": "Upright Piano",
-        "price": "Liên hệ",
-        "image": "https://placehold.co/800x600/f5f5f4/171717?text=Yamaha+U3S"
+        "name": "Roland LX708",
+        "category": "Digital Piano",
+        "price": "115.000.000đ",
+        "image": "https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?q=80&w=1000&auto=format&fit=crop"
     },
     {
         "id": 4,
-        "name": "Kawai K-300",
-        "category": "Upright Piano",
-        "price": "Liên hệ",
-        "image": "https://placehold.co/800x600/f5f5f4/171717?text=Kawai+K-300"
-    },
-    {
-        "id": 5,
-        "name": "Roland LX708",
-        "category": "Digital Piano",
-        "price": "Liên hệ",
-        "image": "https://placehold.co/800x600/f5f5f4/171717?text=Roland+LX708"
-    },
-    {
-        "id": 6,
-        "name": "Casio Celviano",
-        "category": "Digital Piano",
-        "price": "Liên hệ",
-        "image": "https://placehold.co/800x600/f5f5f4/171717?text=Casio+Celviano"
+        "name": "Steinway Model S",
+        "category": "Grand Piano",
+        "price": "3.100.000.000đ",
+        "image": "https://images.unsplash.com/photo-1552422535-c45813c61732?q=80&w=1000&auto=format&fit=crop"
     }
 ]
